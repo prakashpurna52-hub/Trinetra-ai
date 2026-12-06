@@ -1,0 +1,8 @@
+# Trinetra AI — CV & RTSP engine (backend/cv_main.py)
+fastapi>=0.115.0
+uvicorn[standard]>=0.29.0
+websockets>=12.0
+pydantic>=2.10.0
+numpy>=1.26
+opencv-python>=4.9        # >=4.6 recommended: RTSP open/read timeouts are passed at open time
+python-dotenv>=1.0.1
